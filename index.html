@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ristorante Casablanca</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f7f1e3;
+color:#333;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1604908176997-4313c4f0da2d") center/cover;
+height:500px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+header h1{
+font-size:60px;
+background:rgba(0,0,0,0.5);
+padding:10px 30px;
+border-radius:10px;
+}
+
+.menu-btn{
+margin-top:20px;
+padding:15px 40px;
+font-size:20px;
+background:#d4af37;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+nav{
+background:#8b0000;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.dish{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dish img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Ristorante Casablanca</h1>
+<p>Autentica cucina marocchina</p>
+<a href="#menu">
+<button class="menu-btn">Guarda il Menù</button>
+</a>
+</header>
+
+<nav>
+
+<a href="#menu">Menù</a>
+<a href="#about">Chi siamo</a>
+<a href="#events">Eventi</a>
+<a href="#contact">Contatti</a>
+
+</nav>
+
+<section id="menu">
+
+<h2>Menù Marocchino</h2>
+
+<div class="menu-grid">
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<h3>Tajine pollo limone e olive</h3>
+<p>Tajine tradizionale con spezie marocchine</p>
+<p><strong>15€</strong></p>
+</div>
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1604908554027-04e7d182d4c3">
+<h3>Cous Cous reale</h3>
+<p>Cous cous con carne, verdure e spezie</p>
+<p><strong>18€</strong></p>
+</div>
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1625944525903-d5b8b1c79cd4">
+<h3>Briouat</h3>
+<p>Triangoli croccanti ripieni</p>
+<p><strong>6€</strong></p>
+</div>
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1598514982841-45b9c8c6c5c4">
+<h3>Pastilla di pollo</h3>
+<p>Piatto dolce e salato con mandorle</p>
+<p><strong>14€</strong></p>
+</div>
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1572441710534-6800c9c7f1c2">
+<h3>Baghrir</h3>
+<p>Pancake marocchini con miele</p>
+<p><strong>5€</strong></p>
+</div>
+
+<div class="dish">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<h3>Tè marocchino alla menta</h3>
+<p>Tè verde con menta fresca</p>
+<p><strong>3€</strong></p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>Chi siamo</h2>
+
+<p>
+Il ristorante Casablanca porta nel cuore della città i sapori autentici del Marocco.
+Le nostre ricette sono preparate con spezie tradizionali, ingredienti freschi
+e una lunga tradizione culinaria.
+</p>
+
+</section>
+
+<section id="events">
+
+<h2>Eventi</h2>
+
+<p>
+Organizziamo serate marocchine con musica tradizionale,
+cene speciali e degustazioni di piatti tipici.
+</p>
+
+</section>
+
+<section id="contact">
+
+<h2>Contatti</h2>
+
+<p>Telefono: +39 000000000</p>
+<p>Email: info@ristorantecasablanca.com</p>
+<p>Seguici su Instagram e TikTok</p>
+
+</section>
+
+<footer>
+
+<p>© Ristorante Casablanca</p>
+
+</footer>
+
+</body>
+</html>
